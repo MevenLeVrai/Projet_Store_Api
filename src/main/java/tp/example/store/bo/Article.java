@@ -1,22 +1,16 @@
-package tp.example.store.jpa;
+package tp.example.store.bo;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-
 
 @Entity
-public class Person {
-
+public class Article {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     public Long id;
-    public String pseudo;
-
+    public String title;
     public void setId(Long id) {
         this.id = id;
     }
